@@ -133,6 +133,8 @@ export type RangePickerSharedProps<DateType> = {
   nextIcon?: VueNode;
   superPrevIcon?: VueNode;
   superNextIcon?: VueNode;
+  /** When set, auto-switching between panels will not update the view date */
+  unlinkPanels?: boolean;
 };
 
 type OmitPickerProps<Props> = Omit<
@@ -258,6 +260,7 @@ function RangerPicker<DateType>() {
       'nextIcon',
       'superPrevIcon',
       'superNextIcon',
+      'unlinkPanels',
     ] as any,
     setup(props, { attrs, expose }) {
       const needConfirmButton = computed(
@@ -463,6 +466,13 @@ function RangerPicker<DateType>() {
           // Open to reset view date
           if (!mergedOpen.value) {
             setViewDate(null, index);
+          } else if (props.unlinkPanels) {
+            // When auto-switching from another panel (picker already open),
+            // keep the start date's view instead of jumping to end date's panel view
+            const startDate = getValue(mergedValue.value, 0);
+            if (startDate) {
+              setViewDate(startDate, index);
+            }
           }
         } else if (mergedActivePickerIndex.value === index) {
           triggerInnerOpen(newOpen);

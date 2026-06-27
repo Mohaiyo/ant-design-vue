@@ -182,6 +182,7 @@ coverDark: https://mdn.alipayobjects.com/huamei_7uahnr/afts/img/A*3OpRQKcygo8AAA
 | separator | 设置分隔符 | string \| v-slot:separator | `<SwapRightOutlined />` |  |
 | showTime | 增加时间选择功能 | Object\|boolean | [TimePicker Options](/components/time-picker/#api) |  |
 | showTime.defaultValue | 设置用户选择日期时默认的时分秒，[例子](#components-date-picker-demo-disabled-date) | [dayjs](https://day.js.org/)\[] | \[dayjs(), dayjs()] |  |
+| unlinkPanels | 开启后，面板间自动切换时不会更新视图日期 | boolean | false | 4.0 |
 | value(v-model) | 日期 | [dayjs](https://day.js.org/)\[] | - |  |
 
 ### RangePicker 事件

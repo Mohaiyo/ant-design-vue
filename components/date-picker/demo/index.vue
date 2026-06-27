@@ -16,6 +16,7 @@
     <Switchable />
     <Suffix />
     <statusVue />
+    <UnlinkPanels />
     <placementVue />
   </demo-sort>
 </template>
@@ -37,6 +38,7 @@ import Bordered from './bordered.vue';
 import RangePicker from './range-picker.vue';
 import placementVue from './placement.vue';
 import statusVue from './status.vue';
+import UnlinkPanels from './unlink-panels.vue';
 import CN from '../index.zh-CN.md';
 import US from '../index.en-US.md';
 import { defineComponent } from 'vue';
@@ -46,6 +48,7 @@ export default defineComponent({
   US,
   components: {
     statusVue,
+    UnlinkPanels,
     placementVue,
     Basic,
     DateRender,

@@ -245,6 +245,7 @@ function rangePickerProps<DateType>() {
         (values: RangeValue<DateType> | RangeValue<string>, modes: [PanelMode, PanelMode]) => void
       >(),
     onOk: functionType<(dates: RangeValue<DateType> | RangeValue<string>) => void>(),
+    unlinkPanels: booleanType(),
   };
 }
 
@@ -281,6 +282,7 @@ export interface RangePickerProps<DateType> {
     modes: [PanelMode, PanelMode],
   ) => void;
   onOk?: (dates: RangeValue<DateType> | RangeValue<string>) => void;
+  unlinkPanels?: boolean;
 }
 
 export type ExtraDatePickerProps<DateType> = {

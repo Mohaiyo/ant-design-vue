@@ -181,6 +181,7 @@ The following APIs are shared by DatePicker, RangePicker.
 | separator | Set separator between inputs | string \| v-slot:separator | `<SwapRightOutlined />` |  |
 | showTime | To provide an additional time selection | object \| boolean | [TimePicker Options](/components/time-picker/#api) |  |
 | showTime.defaultValue | To set default time of selected date, [demo](#components-date-picker-demo-disabled-date) | [dayjs](https://day.js.org/)\[] | \[dayjs(), dayjs()] |  |
+| unlinkPanels | When set, auto-switching between panels will not update the view date | boolean | false | 4.0 |
 | value(v-model) | To set date | \[[dayjs](https://day.js.org/), [dayjs](https://day.js.org/)] | - |  |
 
 ### RangePicker Events
